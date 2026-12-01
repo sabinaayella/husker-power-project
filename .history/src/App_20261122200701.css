@@ -1,0 +1,125 @@
+/* Entire page */
+* {
+  box-sizing: border-box;
+}
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8e8e8;
+}
+
+/* Main kitchen-table scene */
+.kitchen-table {
+  position: relative;
+  width: min(100vw, 177.78vh);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+/* General image styling */
+.kitchen-table img {
+  display: block;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Soup bowl */
+.bowl {
+  position: absolute;
+  width: 80%;
+  top: 52%;
+  left: 42%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* Clickable letters */
+.letter-button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(24px, 4vw, 65px);
+  font-weight: 600;
+
+  color: #80515c;
+
+  border: none;
+  background: transparent;
+  padding: 5px;
+
+  cursor: pointer;
+  z-index: 4;
+
+  transition: transform 0.2s ease;
+}
+
+.letter-button:hover {
+  transform: translate(-50%, -50%) scale(1.2);
+}
+
+/* Decorations */
+.decoration {
+  position: absolute;
+  width: 30%;
+  left: 4%;
+  bottom: 2%;
+  z-index: 3;
+}
+
+/* Notepad */
+.notepad {
+  position: absolute;
+  width: 100%;
+  right: 0%;
+  bottom: 0%;
+  z-index: 3;
+}
+
+/* Writing directly on the notepad */
+.notepad-text {
+  position: absolute;
+  width: 23%;
+  right: 10%;
+  bottom: 50%;
+  text-align: center;
+  z-index: 5;
+  background: transparent;
+  border: none;
+}
+
+.notepad-text h2 {
+  color: #80515c;
+  font-size: 2rem;
+}
+
+.notepad-text p {
+  color: #80515c;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Confirm button */
+.confirm-button {
+  position: absolute;
+  width: 10%;
+  right: 5%;
+  bottom: 25%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 6;
+}
+
+.confirm-button img {
+  width: 100%;
+}

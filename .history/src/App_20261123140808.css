@@ -1,0 +1,145 @@
+/* Entire page */
+* {
+  box-sizing: border-box;
+}
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8e8e8;
+}
+
+/* Main kitchen-table scene */
+.kitchen-table {
+  position: relative;
+  width: min(100vw, 177.78vh);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+/* General image styling */
+.kitchen-table img {
+  display: block;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Soup bowl */
+.bowl {
+  position: absolute;
+  width: 90%;
+  top: 52%;
+  left: 48%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* Decorations */
+.decoration {
+  position: absolute;
+  width: 100%;
+  left: 2%;
+  bottom: -1%;
+  z-index: 3;
+}
+
+/* Clickable letters */
+.letter-button {
+  position: absolute;
+  transform: translate(-50%, -50%) rotate(var(--letter-rotation));
+
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(40px, 5vw, 90px);
+  font-weight: 650;
+  line-height: 1;
+  -webkit-appearance: none;
+  appearance: none;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 5px;
+
+  cursor: pointer;
+  z-index: 4;
+
+  transition: transform 0.2s ease;
+}
+
+.letter-button:hover {
+  transform: translate(-50%, -50%) rotate(var(--letter-rotation)) scale(1.2);
+}
+
+/* Notepad */
+.notepad {
+  position: absolute;
+  width: 100%;
+  right: 0%;
+  bottom: 0%;
+  z-index: 3;
+}
+
+/* Writing directly on the notepad */
+.notepad-text {
+  position: absolute;
+  font-family: 'Fredoka', sans-serif;
+  width: 23%;
+  right: 7.3%;
+  bottom: 52%;
+  text-align: center;
+  z-index: 5;
+  background: transparent;
+  border: none;
+}
+
+/* Welcome instructions */
+.welcome-text {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+}
+
+/* .welcome-text h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.welcome-text p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+} */
+
+.notepad-text h2 {
+  color: #80515c;
+  font-size: 2rem;
+}
+
+.notepad-text p {
+  color: #80515c;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Confirm button */
+.confirm-button {
+  position: absolute;
+  width: 10%;
+  right: 4%;
+  bottom: 21%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 6;
+}
+
+.confirm-button img {
+  width: 100%;
+}

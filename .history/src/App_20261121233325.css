@@ -1,0 +1,30 @@
+/* Main website container */
+.kitchen-table {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background-color: #f8e8e8;
+}
+
+/* General image styling */
+.kitchen-table img {
+  display: block;
+  object-fit: contain;
+}
+
+/* Soup bowl */
+.soup {
+  position: absolute;
+  width: 400px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* Decorations */
+.decoration {
+  position: absolute;
+  z-index: 3;
+}

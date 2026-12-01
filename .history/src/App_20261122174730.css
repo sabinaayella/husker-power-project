@@ -1,0 +1,116 @@
+/* Main website container */
+.kitchen-table {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 100vh;
+  margin: auto;
+  overflow: hidden;
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+/* General image styling */
+.kitchen-table img {
+  display: block;
+  object-fit: contain;
+}
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8e8e8;
+}
+
+/* Soup bowl */
+.bowl {
+  position: absolute;
+  width: 1000px;
+  top: 50%;
+  left: 48%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* P */
+.letter_P {
+  position: absolute;
+  width: 1000px;
+  top: 50%;
+  left: 48%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* O */
+.letter_O {
+  position: absolute;
+  width: 1000px;
+  top: 50%;
+  left: 48%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* W */
+.letter_W {
+  position: absolute;
+  width: 1000px;
+  top: 50%;
+  left: 48%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* E */
+.letter_E {
+  position: absolute;
+  width: 1000px;
+  top: 50%;
+  left: 48%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* R */
+.letter_R {
+  position: absolute;
+  width: 1000px;
+  top: 50%;
+  left: 48%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* notepad */
+.notepad {
+  position: absolute;
+  width: 1200px;
+  right: 1%;
+  bottom: -1%;
+  z-index: 3;
+}
+
+/* confirm button */
+.confirmButton {
+  position: absolute;
+  width: 1200px;
+  right: 1%;
+  bottom: -1%;
+  z-index: 5;
+}
+
+/* Decorations */
+.decoration {
+  position: absolute;
+  width: 1000px;
+  left: 10%;
+  bottom: 0%;
+  z-index: 3;
+}
+

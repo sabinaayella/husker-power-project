@@ -1,0 +1,56 @@
+/* Main website container */
+.kitchen-table {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 100vh;
+  overflow: hidden;
+
+  background-color: #f8e8e8;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* General image styling */
+.kitchen-table img {
+  display: block;
+  object-fit: contain;
+}
+
+/* Soup bowl */
+.bowl {
+  position: absolute;
+  width: 900px;
+  top: 50%;
+  left: 48%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* notepad */
+.notepad {
+  position: absolute;
+  width: 950px;
+  right: 0%;
+  bottom: 0%;
+  z-index: 3;
+}
+
+/* confirm button */
+.confirmButton {
+  position: absolute;
+  width: 700px;
+  right: 10%;
+  bottom: 20%;
+  z-index: 5;
+}
+
+/* Decorations */
+.decoration {
+  position: absolute;
+  width: 1000px;
+  left: 0%;
+  bottom: 0%;
+  z-index: 3;
+}
