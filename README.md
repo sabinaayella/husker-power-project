@@ -1,7 +1,16 @@
-# Husker Power Project
+# React + Vite
 
-I created this cute, basic website to integrate my learning from my first semester into a tangible, multimedia project for my UHON 101H class.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## How To Use
+Currently, two official plugins are available:
 
-Husker Student POWER (Purpose, Ownership, Wellbeing, Engagement, Relationships) are the foundational elements for the Husker Experience at the University of Nebraska-Lincoln. Click on each of the letters in the alphabet soup to learn about my experience at UNL in accordance with a letter of POWER.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the Oxlint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
