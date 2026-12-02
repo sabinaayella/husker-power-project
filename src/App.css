@@ -54,8 +54,6 @@
 .letter-button {
   position: absolute;
   transform: translate(-50%, -50%) rotate(var(--letter-rotation));
-
-  color: #ffd95b;
   font-family: 'Fredoka', sans-serif;
   font-size: clamp(40px, 5vw, 90px);
   font-weight: 650;
@@ -95,7 +93,6 @@
   bottom: 27%;
   text-align: center;
   z-index: 5;
-  color: #80515c;
 }
 
 /* Welcome message */
@@ -121,6 +118,8 @@
   position: relative;
   top: 15px;
   font-size: 2rem;
+  -webkit-text-stroke: 4px #80515c;
+  paint-order: stroke fill;
 }
 
 .letter-info p {
@@ -131,6 +130,8 @@
   font-size: 1.1rem;
   line-height: 1.5;
   white-space: pre-line;
+  -webkit-text-stroke: 0.5px #80515c;
+  paint-order: stroke fill;
 }
 
 .letter-info p::-webkit-scrollbar {

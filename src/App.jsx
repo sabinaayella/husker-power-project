@@ -62,11 +62,11 @@ function App() {
   };
 
   const letters = [
-    { id: 'P', top: '46%', left: '32%', rotation: -12 },
-    { id: 'O', top: '43%', left: '40.5%', rotation: 8 },
-    { id: 'W', top: '56%', left: '36%', rotation: -4 },
-    { id: 'E', top: '57%', left: '45%', rotation: 14 },
-    { id: 'R', top: '46%', left: '49%', rotation: -8 },
+    { id: 'P', top: '46%', left: '32%', color: '#F4A6A6', rotation: -12 },
+    { id: 'O', top: '43%', left: '40.5%', color: '#eccf73', rotation: 8 },
+    { id: 'W', top: '56%', left: '36%', color: '#A8C9A0', rotation: -4 },
+    { id: 'E', top: '57%', left: '45%', color: '#A9C7E8', rotation: 14 },
+    { id: 'R', top: '46%', left: '49%', color: '#C5AFE0', rotation: -8 },
   ];
 
   return (
@@ -109,8 +109,15 @@ function App() {
             </div>
           ) : (
             <div className="letter-info">
-              <h2>{selectedLetter}</h2>
-              <p>{letterInfo[selectedLetter].description}</p>
+              <h2 style={{
+                color: letters.find(letter => letter.id === selectedLetter).color
+              }}>
+                {letterInfo[selectedLetter].title}
+              </h2>
+              <p style={{
+                color: letters.find(letter => letter.id === selectedLetter).color
+              }}
+              >{letterInfo[selectedLetter].description}</p>
             </div>
           )}
         </div>
